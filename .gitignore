@@ -1,0 +1,40 @@
+# Dependências e builds (Expo / React Native)
+node_modules/
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+*.tsbuildinfo
+.metro-health-check*
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# Pastas nativas geradas pelo Expo (prebuild)
+/ios
+/android
+.kotlin/
+
+# Certificados e chaves de loja
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.pem
+
+# Segredos (o repositório é público)
+.env
+.env.*
+!.env.example
+
+# IDEs e sistema
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.DS_Store
+Thumbs.db
+
+# Observação: o create-expo-app (card S0.08) pode sugerir o .gitignore dele.
+# Se juntar os dois, mantenha as linhas de segredos acima.
