@@ -36,5 +36,5 @@ yarn-error.*
 .DS_Store
 Thumbs.db
 
-# Observação: o create-expo-app (card S0.08) pode sugerir o .gitignore dele.
+# Observação: o create-expo-app (marco 5) pode sugerir o .gitignore dele.
 # Se juntar os dois, mantenha as linhas de segredos acima.
