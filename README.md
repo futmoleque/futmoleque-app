@@ -1,18 +1,10 @@
 # futmoleque-app
 
-App do FutMoleque para iOS e Android: organizar peladas, carta do jogador, jogos, votação e rankings.
+Apps do FutMoleque para iPhone e Android: grupos de pelada, cartinha do jogador, jogos, votação e rankings.
 
-- Stack: React Native com Expo
-- O projeto Expo entra no card S0.08 (tema escuro, ícone e splash)
+- Stack: React Native com Expo, usando o cliente gerado da API.
+- Começa no marco 5, com o sistema web funcionando. Tarefas nas [Issues](https://github.com/futmoleque/futmoleque-app/issues).
 
 ## Como contribuir
 
-Leia o [CONTRIBUTING.md](CONTRIBUTING.md) antes do primeiro commit. Depois de clonar, ative o hook de commit:
-
-```bash
-git config core.hooksPath .githooks
-```
-
-## Histórico
-
-- Estrutura inicial e proteção da main (Sprint 0)
+Leia o [CONTRIBUTING.md](CONTRIBUTING.md) antes do primeiro commit.
